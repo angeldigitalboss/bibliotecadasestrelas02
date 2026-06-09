@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca das Estrelas</title>
+    <meta name="description" content="Biblioteca das Estrelas + 20.000 Ebooks e Audiobooks">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Progress Bar Gamification -->
+    <div class="progress-container">
+        <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Achievement Toast -->
+    <div id="achievement-toast" class="toast hidden">
+        <div class="toast-icon">🏆</div>
+        <div class="toast-content">
+            <h4 id="toast-title">Conquista Desbloqueada!</h4>
+            <p id="toast-desc">Você é um explorador da noite.</p>
+        </div>
+    </div>
+
+    <!-- Header / Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="tagline highlight-text">SE VOCÊ É LEITOR VAI AMAR SABER DESSA NOVIDADE!</p>
+            <h1 class="main-title">Descubra <span class="gradient-text">MAIS DE 20.000 LIVROS</span> IMPERDÍVEIS NA BIBLIOTECA DAS ESTRELAS!!!</h1>
+            <p class="lead-text">
+                Dos clássicos da literatura aos lançamentos que estão conquistando leitores, dos romances e fantasias emocionantes aos guias práticos que impulsionam sua carreira — há um universo de histórias e sabedoria esperando por você. Seja qual for seu estilo, sua próxima grande leitura está aqui! 📚✨
+            </p>
+            <a href="#665" class="cta-button pulse-effect">BAIXAR AGORA MEUS LIVROS</a>
+        </div>
+    </header>
+
+    <!-- Books Showcase Section -->
+    <section class="savings content-section" id="savings" data-achievement="Leitor Curioso">
+        <div class="container">
+            <h2 class="section-title">>>VEJA O TANTO QUE VOCÊ VAI ECONOMIZAR<<</h2>
+            
+            <div class="books-grid">
+                <!-- Book Item 1 -->
+                <div class="book-card interactable">
+                    <img src="homem-mais-rico.jpg" alt="O Homem Mais Rico da Babilônia" class="book-image">
+                    <h3>O Homem Mais Rico da Babilônia</h3>
+                </div>
+
+                <!-- Book Item 2 -->
+                <div class="book-card interactable">
+                    <img src="pai-rico.jpg" alt="Pai Rico, Pai Pobre" class="book-image">
+                    <h3>Pai Rico, Pai Pobre</h3>
+                </div>
+
+                <!-- Book Item 3 -->
+                <div class="book-card interactable">
+                    <img src="48-leis.png" alt="As 48 leis do poder" class="book-image">
+                    <h3>As 48 leis do poder</h3>
+                </div>
+
+                <!-- Book Item 4 -->
+                <div class="book-card interactable">
+                    <img src="bridgertons-box.jpg" alt="Box - Os Bridgertons" class="book-image">
+                    <h3>Box - Os Bridgertons</h3>
+                </div>
+
+                <!-- Book Item 5 -->
+                <div class="book-card interactable">
+                    <img src="serpente-asas.jpg" alt="A serpente e as asas feitas de noite" class="book-image">
+                    <h3>A serpente e as asas feitas de noite</h3>
+                </div>
+            </div>
+
+            <div class="many-more">
+                <p class="huge-text">E MUITOS OUTROS!</p>
+                <div class="price-box new-badge-style">
+                    <span class="cross-price-label">A partir de R$ 1,99</span>
+                </div>
+                <a href="#665" class="cta-button primary mega-button">Garanta acesso imediato</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonuses Section -->
+    <section class="bonuses content-section" id="bonuses" data-achievement="Caçador de Tesouros">
+        <div class="container">
+            <h2 class="section-title">Adquirindo Hoje, Você Garante <span class="gradient-text">2 Bônus Exclusivos</span> que tornam sua Compra Ainda mais Especial!</h2>
+            
+            <div class="bonus-cards">
+                <div class="bonus-item interactable">
+                    <img src="bonus-01a.jpg" alt="Bônus Especial 01 - Livros em Audiobooks" class="bonus-img-full">
+                </div>
+
+                <div class="bonus-item interactable">
+                    <img src="bonus-02a.jpg" alt="Bônus Especial 02 - Comunidade de Leitores" class="bonus-img-full">
+                </div>
+            </div>
+
+            <p class="bonus-closing highlighted-panel">Adquira esses livros e muitos outros que estarão esperando por você! Então corra para aproveitar a promoção!!!</p>
+        </div>
+    </section>
+
+    <!-- Features / Benefits Section -->
+    <section class="features content-section" id="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-item white-card">
+                    <img src="acesso-vitalicio-2.jpg" alt="Selo de Acesso Vitalício" class="feature-img-large">
+                    <h3>Acesso Vitalício e Imediato</h3>
+                    <p>Comprando hoje, você garante todo o Drive contendo os BEST SELLERS e LANÇAMENTOS para sempre ao seu alcance, sem limites e sem expiração. O Acesso a Área de Membros é enviada para seu e-mail, imediatamente após a compra.Dentro da área de membros, você tem acesso ao Drive, com os livros Separados e Organizados.</p>
+                </div>
+                <div class="feature-item white-card">
+                    <img src="garantia-2.jpg" alt="Garantia de 7 dias" class="feature-img-large" style="width: 100%; max-width: 350px;">
+                    <h3>Garantia de 7 dias</h3>
+                    <p>Estamos comprometidos com a sua satisfação! Por isso, oferecemos uma garantia de 7 dias para que você possa testar nosso produto com Lançamentos e BEST SELLERS sem compromisso. Se, por qualquer motivo, você não estiver completamente satisfeito, basta solicitar um reembolso completo dentro desse período. Terá o dinheiro investido de volta!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inserção do Folder -->
+    <section class="folder-section content-section">
+        <div class="container">
+            <img src="folder-01.jpg" alt="Folder Biblioteca" class="folder-img">
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing content-section" id="665" data-achievement="Mestre da Biblioteca">
+        <div class="container">
+            <div class="pricing-dual-grid">
+                <!-- Quadro Esquerda -->
+                <div class="price-card basic-card interactable">
+                    <img src="low-02.png" alt="Acesso Básico" class="pricing-img">
+                    <a href="#upsell-trigger" class="cta-button" id="btn-acesso-basico">Acesso Básico</a>
+                </div>
+
+                <!-- Quadro Direita -->
+                <div class="price-card premium-card glowing interactable" id="5582855">
+                    <img src="oferta-premium.jpg" alt="Oferta Premium Junte-se Hoje" class="pricing-img">
+                    <a href="https://checkout.korvex.com.br/checkout/cmp93g9bd09yb1ys26597oa0r?offer=c0hzoih" class="cta-button primary pulse-effect">Garanta acesso imediato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upsell Modal Trigger / Alternative Section -->
+    <div class="modal-overlay" id="upsell-modal">
+        <div class="glass-card upsell-card modal-content">
+            <span class="close-modal" id="close-upsell">&times;</span>
+            <h2>ESPERE! FAÇA UM UPGRADE!</h2>
+            <ul class="benefits-list">
+                    <li><span>✔</span> 20.000 Livros PDF</li>
+                    <li><span>✔</span> Aúdio-books</li>
+                    <li><span>✔</span> Atualizações de lançamentos</li>
+                    <li><span>✔</span> Compatíveis com Kindle</li>
+                    <li><span>✔</span> Grupo de Leitores</li>
+                    <li><span>✔</span> Acesso vitalício</li>
+                </ul>
+                <div class="upsell-actions">
+                    <div class="highlight-price" style="font-size: 2.5rem; font-weight: 800; color: #ffd700; margin-bottom: 5px;">R$ 9,99</div>
+                    <a href="https://checkout.korvex.com.br/checkout/cmp92tcku08a71rle7ln6cked?offer=cayy5ko" class="cta-button primary glow">Eu aceito o UPGRADE!</a>
+                    <a href="#" id="trigger-basico-modal" class="secondary-link">Obrigado, mais quero apenas o básico.</a>
+                </div>
+                <p class="secure-checkout">🔒 Compra 100% segura</p>
+        </div>
+    </div>
+
+    <!-- Basic Offer Modal -->
+    <div class="modal-overlay" id="basico-modal">
+        <div class="glass-card upsell-card modal-content" style="text-align: center; padding: 20px;">
+            <span class="close-modal" id="close-basico">&times;</span>
+            <img src="popup-basico-final.jpg" alt="Oferta Básica" style="max-width: 100%; border-radius: 10px; margin-bottom: 20px;">
+            <div class="upsell-actions">
+                <a href="https://checkout.korvex.com.br/checkout/cmp93jfds09yy1ys2t09kncvb?offer=s885ug2" class="cta-button primary glow" style="width: 100%;">Eu aceito o BÁSICO!</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Todos os Direitos Reservados</p>
+            <p>Termos de Uso - Privacidade</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
